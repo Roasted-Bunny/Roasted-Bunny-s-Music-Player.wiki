@@ -1,6 +1,6 @@
-[First version image. ](https://cdn.discordapp.com/attachments/386536684201836570/570863018200793088/image0.jpg)
+![First version image. ](https://cdn.discordapp.com/attachments/386536684201836570/570863018200793088/image0.jpg)
 
-[First version code. ](https://cdn.discordapp.com/attachments/386536684201836570/570863017630105612/image1.jpg)
+![First version code. ](https://cdn.discordapp.com/attachments/386536684201836570/570863017630105612/image1.jpg)
 Welcome to the Roasted-Bunny-s-Music-Player wiki!
 https://musicplayer.roastedbunny.co.uk
 
