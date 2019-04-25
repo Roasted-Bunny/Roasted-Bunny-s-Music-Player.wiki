@@ -3,7 +3,7 @@
 ![First version code. ](https://cdn.discordapp.com/attachments/386536684201836570/570863017630105612/image1.jpg)
 
 
-Welcome to the Roasted-Bunny-s-Music-Player wiki!
+Welcome to the Roasted Bunny’s Music Player wiki!
 
 
 https://musicplayer.roastedbunny.co.uk
