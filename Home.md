@@ -11,4 +11,4 @@ https://musicplayer.roastedbunny.co.uk
 This was first written in [Notepad ++](https://notepad-plus-plus.org/) but was later written in [Atom](https://atom.io/). The first version was written 18th February 2019.
 
 
-https://musicplayer.co.uk is hosted on a [Raspberry Pi](https://www.raspberrypi.org/) running [Caddy Server](https://caddyserver.com/). 
+https://musicplayer.roastedbunny.co.uk is hosted on a [Raspberry Pi](https://www.raspberrypi.org/) running [Caddy Server](https://caddyserver.com/). 
