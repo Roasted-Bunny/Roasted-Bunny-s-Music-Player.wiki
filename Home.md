@@ -1,4 +1,4 @@
-**# Welcome to the Roasted Bunny’s Music Player wiki!**#
+# Welcome to the Roasted Bunny’s Music Player wiki!
 
 https://musicplayer.roastedbunny.co.uk/
 
